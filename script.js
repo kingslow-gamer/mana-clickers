@@ -69,26 +69,26 @@ document.addEventListener('DOMContentLoaded', function () {
     let totalMana = 0;
     let cookiesPerClick = 0.01;
 
-    let upgradeCost = 2;
-    let pickaxeCost = 60;
-    let farmCost = 220;
-    let mineCost = 1100;
-    let factoryCost = 3400;
-    let bankCost = 8900;
-    let templeCost = 30000;
-    let wizardCost = 125000;
+    let upgradeCost = 0.50;
+    let pickaxeCost = 6;
+    let farmCost = 55;
+    let mineCost = 400;
+    let factoryCost = 2200;
+    let bankCost = 10500;
+    let templeCost = 48000;
+    let wizardCost = 210000;
 
-    let autotapCps = 0.25;
-    let pickaxeCps = 1.5;
-    let farmCps = 8;
-    let mineCps = 42;
-    let factoryCps = 150;
+    let autotapCps = 0.10;
+    let pickaxeCps = 0.60;
+    let farmCps = 3.50;
+    let mineCps = 18;
+    let factoryCps = 80;
     let bankCps = 320;
-    let templeCps = 999;
-    let wizardCps = 2800;
+    let templeCps = 1250;
+    let wizardCps = 4900;
 
     let clickBoostCost = 0.15;
-    const clickBoostAdd = 0.005;
+    const clickBoostAdd = 0.02;
     let ownedClickBoosts = 0;
 
     cookiesPerClick = 0.01 + clickBoostAdd * ownedClickBoosts;
@@ -453,18 +453,18 @@ document.addEventListener('DOMContentLoaded', function () {
     }
 
     function ensureButtonStructure(button) {
-        if (!button) return;
+    if (!button) return;
 
-        if (!button.hasAttribute('role')) button.setAttribute('role', 'button');
-        if (!button.hasAttribute('tabindex')) button.setAttribute('tabindex', '0');
+    if (!button.hasAttribute('role')) button.setAttribute('role', 'button');
+    if (!button.hasAttribute('tabindex')) button.setAttribute('tabindex', '0');
 
-        button.innerHTML = `
-            <span class="btn-cost">
-                <span class="inline-cookie">💧</span>
-                <span class="cost" data-value="0">${formatCookieValue(0)}</span>
-            </span>
-        `;
-    }
+button.innerHTML = `
+    <span class="btn-cost">
+        <span class="mana-cost">${manaEmoji}</span>
+        <span class="cost" data-value="0">${formatCookieValue(0)}</span>
+    </span>
+`;
+}
 
     function addRippleEffect(button) {
         if (!button || button._rippleAttached) return;
@@ -567,7 +567,7 @@ document.addEventListener('DOMContentLoaded', function () {
         const labels = [
             { id: 'autotap-label', text: 'Autotap', cps: autotapCps, owned: ownedAutotaps, produced: producedAutotaps, tooltipId: 'autotap-tooltip' },
             { id: 'clickboost-label', text: 'Clickboost', cps: 0, owned: ownedClickBoosts, produced: 0, tooltipId: 'clickboost-tooltip' },
-            { id: 'pickaxe-label', text: 'Pickaxe', cps: pickaxeCps, owned: ownedPickaxes, produced: producedPickaxes, tooltipId: 'pickaxe-tooltip' },
+            { id: 'pickaxe-label', text: 'Mana Wisp', cps: pickaxeCps, owned: ownedPickaxes, produced: producedPickaxes, tooltipId: 'pickaxe-tooltip' },
             { id: 'farm-label', text: 'Shovel', cps: farmCps, owned: ownedFarms, produced: producedFarms, tooltipId: 'farm-tooltip' },
             { id: 'mine-label', text: 'Crystal', cps: mineCps, owned: ownedMines, produced: producedMines, tooltipId: 'mine-tooltip' },
             { id: 'factory-label', text: 'Factory', cps: factoryCps, owned: ownedFactories, produced: producedFactories, tooltipId: 'factory-tooltip' },
@@ -589,9 +589,9 @@ document.addEventListener('DOMContentLoaded', function () {
             const producingValue = Math.floor(itemTotalCps);
 
             if (item.id === 'clickboost-label') {
-                label.innerHTML = `<strong>${item.text}</strong><span class="subtitle">+${formatCookieValue(clickBoostAdd)}/click</span><span class="tooltiptext" id="${item.tooltipId}">Owned: ${formatCookieValue(item.owned)}<br>Gives ${formatCookieValue(clickBoostAdd)} per upgrade</span>`;
+                label.innerHTML = `<strong>${item.text}</strong><span class="subtitle">${formatCookieValue(clickBoostAdd)} mpc</span><span class="tooltiptext" id="${item.tooltipId}">Owned: ${formatCookieValue(item.owned)}<br>${formatCookieValue(clickBoostAdd)} mpc per upgrade</span>`;
             } else {
-                label.innerHTML = `<strong>${item.text}</strong><span class="subtitle">+${formattedCps}/s</span><span class="tooltiptext" id="${item.tooltipId}">Owned: ${formatCookieValue(item.owned)}<br>${percent}% of mps<br>${manaEmoji}<span class="produced-number" data-value="${producedValue}">${formatCookieValue(producedValue)}</span> produced<br>Producing <span class="producing-number" data-value="${producingValue}">${formatCookieValue(producingValue)}</span>${manaEmoji}/s</span>`;
+                label.innerHTML = `<strong>${item.text}</strong><span class="subtitle">${formattedCps} mps</span><span class="tooltiptext" id="${item.tooltipId}">Owned: ${formatCookieValue(item.owned)}<br>${percent}% of mps<br>${manaEmoji}<span class="produced-number" data-value="${producedValue}">${formatCookieValue(producedValue)}</span> produced<br>Producing <span class="producing-number" data-value="${producingValue}">${formatCookieValue(producingValue)}</span>${manaEmoji} mps</span>`;
             }
 
             const tooltip = document.getElementById(item.tooltipId);
@@ -1007,7 +1007,7 @@ document.addEventListener('DOMContentLoaded', function () {
         manaCount -= clickBoostCost;
         ownedClickBoosts++;
         cookiesPerClick = 0.01 + clickBoostAdd * ownedClickBoosts;
-        clickBoostCost *= 1.5;
+        clickBoostCost *= 1.75;
         updateDisplay();
         playSfx(upgradeSoundElement);
     });
