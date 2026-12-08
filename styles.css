@@ -237,9 +237,8 @@ body.dark-mode #cookie {
     padding-left: 8px;
     transform: translateX(-50%);
     overflow: hidden;
-    border: 3px solid black;
     border-radius: 15px;
-    background-color: #51535d;
+    background-color: #1c1d256e;
     transition: background-color 0.19s ease-in-out;
     height: 71px;
     width: 435px;
@@ -255,7 +254,8 @@ body.dark-mode #cookie {
     padding: 5px 7px;
     border: 0;
     border-radius: 15px;
-    background-color: var(--accent);
+    background-color: #0000003b;
+    border: 0.2rem solid black;
     color: white;
     cursor: pointer;
     font-family: "Game Font", sans-serif;
@@ -264,9 +264,10 @@ body.dark-mode #cookie {
 }
 
 .segmented-control button.selected {
-    border-radius: 30px;
-    background-color: var(--accent-2);
+    border-radius: 15px;
+    background: linear-gradient(180deg, #00aaff, #006ea6);
     color: white;
+    box-shadow: inset 0 -2.5px 0 #00000080;
 }
 
 .home-icon {
@@ -341,15 +342,15 @@ body.dark-mode .segmented-control button:hover:not(.selected) {
 /* Buildings panel */
 .upgrade-container {
     position: absolute;
-    top: 175px;
+    top: 117px;
     left: 50%;
     display: flex;
     flex-direction: column;
     align-items: flex-start;
     gap: 10px;
-    width: 462px;
-    height: 540px;
-    max-height: 580px;
+    width: 484px;
+    height: 600px;
+    max-height: 600px;
     padding: 16px;
     overflow-y: auto;
     border: 5px solid black;
@@ -381,7 +382,7 @@ body.dark-mode .segmented-control button:hover:not(.selected) {
     paint-order: stroke fill;
     -webkit-text-stroke: 5px black;
     filter: drop-shadow(0 1.5px 0 #000);
-    margin-left: 36%;
+    margin-left: -2px;
 }
 
 .upgrade-item {
@@ -389,8 +390,8 @@ body.dark-mode .segmented-control button:hover:not(.selected) {
     align-items: center;
     justify-content: space-between;
     gap: 12px;
-    width: 420px;
-    padding: 15px 12px;
+    width: 430px;
+    padding: 8px 7px;
     border: 0.2rem solid;
     border-radius: 24px;
     background-color: #0000003b;
@@ -1534,6 +1535,16 @@ body.dark-mode .close-panel-modal {
     height: auto;
 }
 
+.upgrade-container > .segmented-control {
+    position: relative;
+    top: auto;
+    left: auto;
+    flex: 0 0 auto;
+    width: 100%;
+    height: 64px;
+    transform: none;
+}
+
 .navigation-menu {
     top: 110px;
     right: 20px;
@@ -1550,4 +1561,127 @@ body.dark-mode .close-panel-modal {
         top: 82px;
         right: 12px;
     }
+}
+
+/* Persistent tab header and shared content area */
+#upgrade-container {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    overflow: hidden;
+}
+
+#upgrade-container > .segmented-control {
+    position: relative;
+    top: auto;
+    left: auto;
+    z-index: 1;
+    flex: 0 0 64px;
+    width: 100%;
+    height: 64px;
+    transform: none;
+}
+
+#upgrade-container > .tab-view {
+    flex: 1 1 auto;
+    width: 100%;
+    min-height: 0;
+    margin-top: 10px;
+    overflow-y: auto;
+}
+
+#buildings-view {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+#buildings-view[hidden],
+#upgrade-container > #upgrades-container[hidden] {
+    display: none !important;
+}
+
+/* Reset the old standalone Upgrades panel positioning */
+#upgrade-container > #upgrades-container {
+    position: relative;
+    inset: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    width: 100%;
+    height: auto;
+    max-height: none;
+    padding: 0;
+    overflow-y: auto;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+    filter: none;
+    transform: none;
+}
+
+#upgrade-container > #upgrades-container[hidden] {
+    display: none !important;
+}
+
+#upgrade-container > #upgrades-container .panel-title,
+#buildings-view > .panel-title {
+    flex: 0 0 auto;
+    width: 100%;
+}
+
+#upgrade-container > #buildings-view > .upgrade-item {
+    width: 100%;
+}
+
+@media (max-width: 480px) {
+    #upgrade-container {
+        width: calc(100% - 24px);
+        max-height: calc(100vh - 130px);
+    }
+
+    #upgrade-container > #buildings-view > .upgrade-item {
+        gap: 8px;
+    }
+
+    #upgrade-container > #buildings-view > .upgrade-item button {
+        width: min(160px, 42%);
+    }
+}
+
+/* Hide scrollbars while keeping tab content scrollable */
+#buildings-view,
+#upgrades-container {
+    scrollbar-width: none;      /* Firefox */
+    -ms-overflow-style: none;   /* Internet Explorer and Edge Legacy */
+}
+
+#buildings-view::-webkit-scrollbar,
+#upgrades-container::-webkit-scrollbar {
+    display: none;              /* Chrome, Safari, and newer Edge */
+    width: 0;
+    height: 0;
+}
+
+/* Prevent the Autoclicks heading's outline from clipping at the top */
+#buildings-view,
+#upgrades-container {
+    padding: 8px 4px 12px;
+}
+
+#buildings-view > .panel-title,
+#upgrades-container > .panel-title {
+    margin-top: 4px;
+    line-height: 1.35;
+}
+
+#upgrade-container > #buildings-view > .panel-title,
+#upgrade-container > #upgrades-container > .panel-title {
+    width: 100%;
+    margin-right: 0;
+    margin-left: 0;
+    text-align: center;
 }

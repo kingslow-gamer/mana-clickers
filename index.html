@@ -1,11 +1,10 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mana Clickers</title>
 
-    <!-- Preload local fonts for better performance -->
     <link rel="prefetch" href="1.ttf" as="font" type="font/ttf" crossorigin>
     <link rel="prefetch" href="2.ttf" as="font" type="font/ttf" crossorigin>
 
@@ -33,27 +32,10 @@
         <div id="per-second">0.0/s</div>
 
         <div class="cookie-section">
-            <img id="cookie" src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/af8bc113-d9a4-40cf-9077-06b673c583e0/dlyaxmt-560e69d6-5c7f-4398-a1c2-185ea8492e09.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi9hZjhiYzExMy1kOWE0LTQwY2YtOTA3Ny0wNmI2NzNjNTgzZTAvZGx5YXhtdC01NjBlNjlkNi01YzdmLTQzOTgtYTFjMi0xODVlYTg0OTJlMDkucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.evf-Y9_EM8dsSuCkPY9RQ2z0n55A9y5sDLTWWaj8PoE" alt="Mana Click">
-        </div>
-
-        <div class="segmented-control" role="tablist" aria-label="Tabs">
-<button id="buildings-button" class="selected" aria-pressed="true" aria-label="Buildings">
-    <img
-        class="home-icon"
-        src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/eff096d8-b43d-416f-b75c-61bba49442fd/dnfeutg-1e742794-94b4-47d2-9d2b-747ef04fe558.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi9lZmYwOTZkOC1iNDNkLTQxNmYtYjc1Yy02MWJiYTQ5NDQyZmQvZG5mZXV0Zy0xZTc0Mjc5NC05NGI0LTQ3ZDItOWQyYi03NDdlZjA0ZmU1NTgucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0._jmZSS4QAuKYJB3mlp42XdPMVFwQm5osd7QKdRBBt8Y"
-        width="20"
-        height="20"
-        alt=""
-        aria-hidden="true">
-</button>
-<button id="upgrades-button" aria-pressed="false" aria-label="Upgrades">
-    <img
-        class="seg-icon"
-        src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/eff096d8-b43d-416f-b75c-61bba49442fd/dnf5rck-7359ea7f-06bb-4449-9ce2-0da1c79a5cac.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi9lZmYwOTZkOC1iNDNkLTQxNmYtYjc1Yy02MWJiYTQ5NDQyZmQvZG5mNXJjay03MzU5ZWE3Zi0wNmJiLTQ0NDktOWNlMi0wZGExYzc5YTVjYWMucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.uXSg8mNz-nmQKB0YVfiyb1HeVK-MqGZNZKU_XrGkmQY"
-        alt=""
-        aria-hidden="true">
-</button>
-
+            <img
+                id="cookie"
+                src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/af8bc113-d9a4-40cf-9077-06b673c583e0/dlyaxmt-560e69d6-5c7f-4398-a1c2-185ea8492e09.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi9hZjhiYzExMy1kOWE0LTQwY2YtOTA3Ny0wNmI2NzNjNTgzZTAvZGx5YXhtdC01NjBlNjlkNi01YzdmLTQzOTgtYTFjMi0xODVlYTg0OTJlMDkucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.evf-Y9_EM8dsSuCkPY9RQ2z0n55A9y5sDLTWWaj8PoE"
+                alt="Mana Click">
         </div>
 
         <button id="settings-button"
@@ -77,94 +59,183 @@
             </button>
 
             <button class="navigation-menu-item" type="button" data-open-panel="settings">
-<img
-    class="menu-settings-icon"
-    src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/eff096d8-b43d-416f-b75c-61bba49442fd/dnei74z-c740693e-ec62-4570-98b4-eaaed1e38c9e.png/v1/fill/w_911,h_877/game_settings_by_kingslow_gamer_dnei74z-pre.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTIzMCIsInBhdGgiOiIvZi9lZmYwOTZkOC1iNDNkLTQxNmYtYjc1Yy02MWJiYTQ5NDQyZmQvZG5laTc0ei1jNzQwNjkzZS1lYzYyLTQ1NzAtOThiNC1lYWFlZDFlMzhjOWUucG5nIiwid2lkdGgiOiI8PTEyNzgifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.ji_Ydb91f6kNOr4JZ-6z9h6gw5f4gg84bz91B3ZomsU"
-    alt=""
-    aria-hidden="true">
+                <img
+                    class="menu-settings-icon"
+                    src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/eff096d8-b43d-416f-b75c-61bba49442fd/dnei74z-c740693e-ec62-4570-98b4-eaaed1e38c9e.png/v1/fill/w_911,h_877/game_settings_by_kingslow_gamer_dnei74z-pre.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTIzMCIsInBhdGgiOiIvZi9lZmYwOTZkOC1iNDNkLTQxNmYtYjc1Yy02MWJiYTQ5NDQyZmQvZG5laTc0ei1jNzQwNjkzZS1lYzYyLTQ1NzAtOThiNC1lYWFlZDFlMzhjOWUucG5nIiwid2lkdGgiOiI8PTEyNzgifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.ji_Ydb91f6kNOr4JZ-6z9h6gw5f4gg84bz91B3ZomsU"
+                    alt=""
+                    aria-hidden="true">
                 <span>Settings</span>
             </button>
         </div>
 
         <div class="upgrade-container" id="upgrade-container">
-            <div class="panel-title">Autoclicks</div>
+            <!-- Persistent tab header: do not place this inside either tab view. -->
+            <div class="segmented-control" role="tablist" aria-label="Tabs">
+                <button id="buildings-button"
+                        class="selected"
+                        type="button"
+                        role="tab"
+                        aria-pressed="true"
+                        aria-selected="true"
+                        aria-controls="buildings-view"
+                        aria-label="Buildings">
+                    <img
+                        class="home-icon"
+                        src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/eff096d8-b43d-416f-b75c-61bba49442fd/dnfeutg-1e742794-94b4-47d2-9d2b-747ef04fe558.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi9lZmYwOTZkOC1iNDNkLTQxNmYtYjc1Yy02MWJiYTQ5NDQyZmQvZG5mZXV0Zy0xZTc0Mjc5NC05NGI0LTQ3ZDItOWQyYi03NDdlZjA0ZmU1NTgucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0._jmZSS4QAuKYJB3mlp42XdPMVFwQm5osd7QKdRBBt8Y"
+                        width="20"
+                        height="20"
+                        alt=""
+                        aria-hidden="true">
+                </button>
 
-            <div class="upgrade-item" id="clickboost-upgrade">
-                <img id="clickboost-image" src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/eff096d8-b43d-416f-b75c-61bba49442fd/dnfv2nz-344640cd-d0a2-4bd2-9986-b9f9a5055e67.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi9lZmYwOTZkOC1iNDNkLTQxNmYtYjc1Yy02MWJiYTQ5NDQyZmQvZG5mdjJuei0zNDQ2NDBjZC1kMGEyLTRiZDItOTk4Ni1iOWY5YTUwNTVlNjcucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.PIk8nViA66lqtX44jTqqx6_T2oNxSWvYxSCes4GQnHc" alt="Clickboost">
-                <div class="label tooltip" id="clickboost-label"><strong>Clickboost: 0</strong><span class="subtitle">+0.02/click</span>
-                    <span class="tooltiptext" id="clickboost-tooltip">Gives 0.02 per upgrade</span>
-                </div>
-                <button id="clickboost-button"></button>
+                <button id="upgrades-button"
+                        type="button"
+                        role="tab"
+                        aria-pressed="false"
+                        aria-selected="false"
+                        aria-controls="upgrades-container"
+                        aria-label="Upgrades">
+                    <img
+                        class="seg-icon"
+                        src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/eff096d8-b43d-416f-b75c-61bba49442fd/dnf5rck-7359ea7f-06bb-4449-9ce2-0da1c79a5cac.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi9lZmYwOTZkOC1iNDNkLTQxNmYtYjc1Yy02MWJiYTQ5NDQyZmQvZG5mNXJjay03MzU5ZWE3Zi0wNmJiLTQ0NDktOWNlMi0wZGExYzc5YTVjYWMucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.uXSg8mNz-nmQKB0YVfiyb1HeVK-MqGZNZKU_XrGkmQY"
+                        alt=""
+                        aria-hidden="true">
+                </button>
             </div>
 
-            <div class="upgrade-item">
-                <img id="autotap-image" src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/eff096d8-b43d-416f-b75c-61bba49442fd/dnfv1da-6eb1744d-064c-4050-b1a3-81ab45d6332f.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi9lZmYwOTZkOC1iNDNkLTQxNmYtYjc1Yy02MWJiYTQ5NDQyZmQvZG5mdjFkYS02ZWIxNzQ0ZC0wNjRjLTQwNTAtYjFhMy04MWFiNDVkNjMzMmYucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.Jo4Hf3lpRPxeCGQrsrF9Q9kMs8jmPPUTjQrveclyDBs" alt="Autotap">
-                <div class="label tooltip" id="autotap-label"><strong>Autotap: 0</strong><span class="subtitle">+0.2/s</span>
-                    <span class="tooltiptext" id="autotap-tooltip">0.00% of cps<br>0 produced so far</span>
+            <div id="buildings-view"
+                 class="tab-view buildings-view"
+                 role="tabpanel"
+                 aria-labelledby="buildings-button">
+                <div class="panel-title">Autoclicks</div>
+
+                <div class="upgrade-item" id="clickboost-upgrade">
+                    <img
+                        id="clickboost-image"
+                        src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/eff096d8-b43d-416f-b75c-61bba49442fd/dnfv2nz-344640cd-d0a2-4bd2-9986-b9f9a5055e67.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi9lZmYwOTZkOC1iNDNkLTQxNmYtYjc1Yy02MWJiYTQ5NDQyZmQvZG5mdjJuei0zNDQ2NDBjZC1kMGEyLTRiZDItOTk4Ni1iOWY5YTUwNTVlNjcucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.PIk8nViA66lqtX44jTqqx6_T2oNxSWvYxSCes4GQnHc"
+                        alt="Clickboost">
+                    <div class="label tooltip" id="clickboost-label">
+                        <strong>Clickboost: 0</strong>
+                        <span class="subtitle">+0.02/click</span>
+                        <span class="tooltiptext" id="clickboost-tooltip">Gives 0.02 per upgrade</span>
+                    </div>
+                    <button id="clickboost-button" type="button" aria-label="Buy Clickboost"></button>
                 </div>
-                <button id="upgrade-button"></button>
+
+                <div class="upgrade-item">
+                    <img
+                        id="autotap-image"
+                        src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/eff096d8-b43d-416f-b75c-61bba49442fd/dnfv1da-6eb1744d-064c-4050-b1a3-81ab45d6332f.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi9lZmYwOTZkOC1iNDNkLTQxNmYtYjc1Yy02MWJiYTQ5NDQyZmQvZG5mdjFkYS02ZWIxNzQ0ZC0wNjRjLTQwNTAtYjFhMy04MWFiNDVkNjMzMmYucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.Jo4Hf3lpRPxeCGQrsrF9Q9kMs8jmPPUTjQrveclyDBs"
+                        alt="Autotap">
+                    <div class="label tooltip" id="autotap-label">
+                        <strong>Autotap: 0</strong>
+                        <span class="subtitle">+0.2/s</span>
+                        <span class="tooltiptext" id="autotap-tooltip">0.00% of cps<br>0 produced so far</span>
+                    </div>
+                    <button id="upgrade-button" type="button" aria-label="Buy Autotap"></button>
+                </div>
+
+                <div class="upgrade-item" id="pickaxe-upgrade" style="display: none;">
+                    <img
+                        id="pickaxe-image"
+                        src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/eff096d8-b43d-416f-b75c-61bba49442fd/dnfv3v6-34b6a1a6-73a0-4aca-b28c-4c099a17fd94.png/v1/fit/w_620,h_657/mana_wisp_by_kingslow_gamer_dnfv3v6-375w-2x.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NjU3IiwicGF0aCI6Ii9mL2VmZjA5NmQ4LWI0M2QtNDE2Zi1iNzVjLTYxYmJhNDk0NDJmZC9kbmZ2M3Y2LTM0YjZhMWE2LTczYTAtNGFjYS1iMjhjLTRjMDk5YTE3ZmQ5NC5wbmciLCJ3aWR0aCI6Ijw9NjIwIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmltYWdlLm9wZXJhdGlvbnMiXX0.nRPlojKdMRh5W1AdRLaM8PZwn1E-ThfN0fHWxx9f1X0"
+                        alt="Pickaxe">
+                    <div class="label tooltip" id="pickaxe-label">
+                        <strong>Pickaxe (0)</strong>
+                        <span class="subtitle">+1.5/s</span>
+                        <span class="tooltiptext" id="pickaxe-tooltip">0.00% of cps<br>0 produced so far</span>
+                    </div>
+                    <button id="pickaxe-button" type="button" aria-label="Buy Mana Wisp"></button>
+                </div>
+
+                <div class="upgrade-item" id="farm-upgrade" style="display: none;">
+                    <img
+                        id="farm-image"
+                        src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/af8bc113-d9a4-40cf-9077-06b673c583e0/dl47c32-b5619189-c091-4640-b1fe-a978b1e8f094.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi9hZjhiYzExMy1kOWE0LTQwY2YtOTA3Ny0wNmI2NzNjNTgzZTAvZGw0N2MzMi1iNTYxOTE4OS1jMDkxLTQ2NDAtYjFmZS1hOTc4YjFlOGYwOTQucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.aXycWSU80CJ55SWPeUbE6cIVPTRmTfMnUnh3trqp2t4"
+                        alt="Farm">
+                    <div class="label tooltip" id="farm-label">
+                        <strong>Shovel: 0</strong>
+                        <span class="subtitle">+7/s</span>
+                        <span class="tooltiptext" id="farm-tooltip">0.00% of cps<br>0 produced so far</span>
+                    </div>
+                    <button id="farm-button" type="button" aria-label="Buy Shovel"></button>
+                </div>
+
+                <div class="upgrade-item" id="mine-upgrade" style="display: none;">
+                    <img
+                        id="mine-image"
+                        src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/af8bc113-d9a4-40cf-9077-06b673c583e0/dl47f1q-200fbe33-0d51-4a78-80a6-9f7b0ae55263.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi9hZjhiYzExMy1kOWE0LTQwY2YtOTA3Ny0wNmI2NzNjNTgzZTAvZGw0N2YxcS0yMDBmYmUzMy0wZDUxLTRhNzgtODBhNi05ZjdiMGFlNTUyNjMucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.OtTs-tsRV4vGniwOTVZ5k3_3FHBe5xY7oHCEeYUM_zc"
+                        alt="Mine">
+                    <div class="label tooltip" id="mine-label">
+                        <strong>Crystal: 0</strong>
+                        <span class="subtitle">+54/s</span>
+                        <span class="tooltiptext" id="mine-tooltip">0.00% of cps<br>0 produced so far</span>
+                    </div>
+                    <button id="mine-button" type="button" aria-label="Buy Crystal"></button>
+                </div>
+
+                <div class="upgrade-item" id="factory-upgrade" style="display: none;">
+                    <img
+                        id="factory-image"
+                        src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/af8bc113-d9a4-40cf-9077-06b673c583e0/dl47gyd-7f66d6a9-4550-49a9-82f0-24dbe94b0a5d.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi9hZjhiYzExMy1kOWE0LTQwY2YtOTA3Ny0wNmI2NzNjNTgzZTAvZGw0N2d5ZC03ZjY2ZDZhOS00NTUwLTQ5YTktODJmMC0yNGRiZTk0YjBhNWQucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.8X86sdDf8OaFSeJ7PLO7LFAGpfHjzgc3YNbx4o-iLH4"
+                        alt="Factory">
+                    <div class="label tooltip" id="factory-label">
+                        <strong>Factory: 0</strong>
+                        <span class="subtitle">+280/s</span>
+                        <span class="tooltiptext" id="factory-tooltip">0.00% of cps<br>0 produced so far</span>
+                    </div>
+                    <button id="factory-button" type="button" aria-label="Buy Factory"></button>
+                </div>
+
+                <div class="upgrade-item" id="bank-upgrade" style="display: none;">
+                    <img
+                        id="bank-image"
+                        src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/af8bc113-d9a4-40cf-9077-06b673c583e0/dl47hov-ebbc9e6d-2137-4648-864a-e16b4b2809fc.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi9hZjhiYzExMy1kOWE0LTQwY2YtOTA3Ny0wNmI2NzNjNTgzZTAvZGw0N2hvdi1lYmJjOWU2ZC0yMTM3LTQ2NDgtODY0YS1lMTZiNGIyODA5ZmMucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.CQ0iKFEXwvsbw7v719_4SFXc4u-kCuFlp4CgIUtyFtw"
+                        alt="Bank">
+                    <div class="label tooltip" id="bank-label">
+                        <strong>Shield: 0</strong>
+                        <span class="subtitle">+1.7k/s</span>
+                        <span class="tooltiptext" id="bank-tooltip">0.00% of cps<br>0 produced so far</span>
+                    </div>
+                    <button id="bank-button" type="button" aria-label="Buy Shield"></button>
+                </div>
+
+                <div class="upgrade-item" id="temple-upgrade" style="display: none;">
+                    <img
+                        id="temple-image"
+                        src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/af8bc113-d9a4-40cf-9077-06b673c583e0/dl5in5y-7c1d358e-086c-4bbf-97a6-d98fa4c3ca26.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi9hZjhiYzExMy1kOWE0LTQwY2YtOTA3Ny0wNmI2NzNjNTgzZTAvZGw1aW41eS03YzFkMzU4ZS0wODZjLTRiYmYtOTdhNi1kOThmYTRjM2NhMjYucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.3pe6bk3A5O3nw1ahjXYNPdL-nyyPGcgyhVWMloEeeFc"
+                        alt="Temple">
+                    <div class="label tooltip" id="temple-label">
+                        <strong>Temple (0)</strong>
+                        <span class="subtitle">+7,800 /sec</span>
+                        <span class="tooltiptext" id="temple-tooltip">0.00% of cps<br>0 produced so far</span>
+                    </div>
+                    <button id="temple-button" type="button" aria-label="Buy Temple"></button>
+                </div>
+
+                <div class="upgrade-item" id="wizard-upgrade" style="display: none;">
+                    <img
+                        id="wizard-image"
+                        src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/af8bc113-d9a4-40cf-9077-06b673c583e0/dl5isz8-c7a36a21-9587-44b8-b201-f14d943d04b2.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi9hZjhiYzExMy1kOWE0LTQwY2YtOTA3Ny0wNmI2NzNjNTgzZTAvZGw1aXN6OC1jN2EzNmEyMS05NTg3LTQ0YjgtYjIwMS1mMTRkOTQzZDA0YjIucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.lhYyFE5zaT9OvBKt3S4AanZ9KGZFMPQK_PEYjO1hjGk"
+                        alt="Wizard Tower">
+                    <div class="label tooltip" id="wizard-label">
+                        <strong>Gametower (0)</strong>
+                        <span class="subtitle">+39,000 /sec</span>
+                        <span class="tooltiptext" id="wizard-tooltip">0.00% of cps<br>0 produced so far</span>
+                    </div>
+                    <button id="wizard-button" type="button" aria-label="Buy Gametower"></button>
+                </div>
             </div>
 
-            <div class="upgrade-item" id="pickaxe-upgrade" style="display: none;">
-                <img id="pickaxe-image" src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/eff096d8-b43d-416f-b75c-61bba49442fd/dnfv3v6-34b6a1a6-73a0-4aca-b28c-4c099a17fd94.png/v1/fit/w_620,h_657/mana_wisp_by_kingslow_gamer_dnfv3v6-375w-2x.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NjU3IiwicGF0aCI6Ii9mL2VmZjA5NmQ4LWI0M2QtNDE2Zi1iNzVjLTYxYmJhNDk0NDJmZC9kbmZ2M3Y2LTM0YjZhMWE2LTczYTAtNGFjYS1iMjhjLTRjMDk5YTE3ZmQ5NC5wbmciLCJ3aWR0aCI6Ijw9NjIwIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmltYWdlLm9wZXJhdGlvbnMiXX0.nRPlojKdMRh5W1AdRLaM8PZwn1E-ThfN0fHWxx9f1X0" alt="Pickaxe">
-                <div class="label tooltip" id="pickaxe-label"><strong>Pickaxe (0)</strong><span class="subtitle">+1.5/s</span>
-                    <span class="tooltiptext" id="pickaxe-tooltip">0.00% of cps<br>0 produced so far</span>
-                </div>
-                <button id="pickaxe-button"></button>
+            <div class="upgrades-container tab-view"
+                 id="upgrades-container"
+                 role="tabpanel"
+                 aria-labelledby="upgrades-button"
+                 aria-live="polite"
+                 hidden>
+                <div class="panel-title">Upgrades</div>
+                <div id="upgrades-list"></div>
             </div>
-
-            <div class="upgrade-item" id="farm-upgrade" style="display: none;">
-                <img id="farm-image" src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/af8bc113-d9a4-40cf-9077-06b673c583e0/dl47c32-b5619189-c091-4640-b1fe-a978b1e8f094.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi9hZjhiYzExMy1kOWE0LTQwY2YtOTA3Ny0wNmI2NzNjNTgzZTAvZGw0N2MzMi1iNTYxOTE4OS1jMDkxLTQ2NDAtYjFmZS1hOTc4YjFlOGYwOTQucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.aXycWSU80CJ55SWPeUbE6cIVPTRmTfMnUnh3trqp2t4" alt="Farm">
-                <div class="label tooltip" id="farm-label"><strong>Shovel: 0</strong><span class="subtitle">+7/s</span>
-                    <span class="tooltiptext" id="farm-tooltip">0.00% of cps<br>0 produced so far</span>
-                </div>
-                <button id="farm-button"></button>
-            </div>
-
-            <div class="upgrade-item" id="mine-upgrade" style="display: none;">
-                <img id="mine-image" src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/af8bc113-d9a4-40cf-9077-06b673c583e0/dl47f1q-200fbe33-0d51-4a78-80a6-9f7b0ae55263.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi9hZjhiYzExMy1kOWE0LTQwY2YtOTA3Ny0wNmI2NzNjNTgzZTAvZGw0N2YxcS0yMDBmYmUzMy0wZDUxLTRhNzgtODBhNi05ZjdiMGFlNTUyNjMucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.OtTs-tsRV4vGniwOTVZ5k3_3FHBe5xY7oHCEeYUM_zc" alt="Mine">
-                <div class="label tooltip" id="mine-label"><strong>Crystal: 0</strong><span class="subtitle">+54/s</span>
-                    <span class="tooltiptext" id="mine-tooltip">0.00% of cps<br>0 produced so far</span>
-                </div>
-                <button id="mine-button"></button>
-            </div>
-
-            <div class="upgrade-item" id="factory-upgrade" style="display: none;">
-                <img id="factory-image" src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/af8bc113-d9a4-40cf-9077-06b673c583e0/dl47gyd-7f66d6a9-4550-49a9-82f0-24dbe94b0a5d.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi9hZjhiYzExMy1kOWE0LTQwY2YtOTA3Ny0wNmI2NzNjNTgzZTAvZGw0N2d5ZC03ZjY2ZDZhOS00NTUwLTQ5YTktODJmMC0yNGRiZTk0YjBhNWQucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.8X86sdDf8OaFSeJ7PLO7LFAGpfHjzgc3YNbx4o-iLH4" alt="Factory">
-                <div class="label tooltip" id="factory-label"><strong>Factory: 0</strong><span class="subtitle">+280/s</span>
-                    <span class="tooltiptext" id="factory-tooltip">0.00% of cps<br>0 produced so far</span>
-                </div>
-                <button id="factory-button"></button>
-            </div>
-
-            <div class="upgrade-item" id="bank-upgrade" style="display: none;">
-                <img id="bank-image" src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/af8bc113-d9a4-40cf-9077-06b673c583e0/dl47hov-ebbc9e6d-2137-4648-864a-e16b4b2809fc.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi9hZjhiYzExMy1kOWE0LTQwY2YtOTA3Ny0wNmI2NzNjNTgzZTAvZGw0N2hvdi1lYmJjOWU2ZC0yMTM3LTQ2NDgtODY0YS1lMTZiNGIyODA5ZmMucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.CQ0iKFEXwvsbw7v719_4SFXc4u-kCuFlp4CgIUtyFtw" alt="Bank">
-                <div class="label tooltip" id="bank-label"><strong>Shield: 0</strong><span class="subtitle">+1.7k/s</span>
-                    <span class="tooltiptext" id="bank-tooltip">0.00% of cps<br>0 produced so far</span>
-                </div>
-                <button id="bank-button"></button>
-            </div>
-
-            <div class="upgrade-item" id="temple-upgrade" style="display: none;">
-                <img id="temple-image" src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/af8bc113-d9a4-40cf-9077-06b673c583e0/dl5in5y-7c1d358e-086c-4bbf-97a6-d98fa4c3ca26.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi9hZjhiYzExMy1kOWE0LTQwY2YtOTA3Ny0wNmI2NzNjNTgzZTAvZGw1aW41eS03YzFkMzU4ZS0wODZjLTRiYmYtOTdhNi1kOThmYTRjM2NhMjYucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.3pe6bk3A5O3nw1ahjXYNPdL-nyyPGcgyhVWMloEeeFc" alt="Temple">
-                <div class="label tooltip" id="temple-label"><strong>Temple (0)</strong><span class="subtitle">+7,800 /sec</span>
-                    <span class="tooltiptext" id="temple-tooltip">0.00% of cps<br>0 produced so far</span>
-                </div>
-                <button id="temple-button"></button>
-            </div>
-
-            <div class="upgrade-item" id="wizard-upgrade" style="display: none;">
-                <img id="wizard-image" src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/af8bc113-d9a4-40cf-9077-06b673c583e0/dl5isz8-c7a36a21-9587-44b8-b201-f14d943d04b2.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi9hZjhiYzExMy1kOWE0LTQwY2YtOTA3Ny0wNmI2NzNjNTgzZTAvZGw1aXN6OC1jN2EzNmEyMS05NTg3LTQ0YjgtYjIwMS1mMTRkOTQzZDA0YjIucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.lhYyFE5zaT9OvBKt3S4AanZ9KGZFMPQK_PEYjO1hjGk" alt="Wizard Tower">
-                <div class="label tooltip" id="wizard-label"><strong>Gametower (0)</strong><span class="subtitle">+39,000 /sec</span>
-                    <span class="tooltiptext" id="wizard-tooltip">0.00% of cps<br>0 produced so far</span>
-                </div>
-                <button id="wizard-button"></button>
-            </div>
-        </div>
-
-        <div class="upgrades-container" id="upgrades-container" aria-live="polite">
-            <div class="panel-title">Upgrades</div>
-            <div id="upgrades-list"></div>
         </div>
 
         <div class="changelog-container" id="changelog-container">
@@ -216,16 +287,26 @@
                 <h1>Audio</h1>
                 <div class="settings-row">
                     <span class="settings-slider-label">Sound</span>
-                    <input type="range" min="0" max="5" value="5" class="settings-slider" id="sfx-volume">
+                    <input type="range"
+                           min="0"
+                           max="5"
+                           value="5"
+                           class="settings-slider"
+                           id="sfx-volume">
                 </div>
 
                 <h1>Display</h1>
-
                 <div class="settings-row" style="align-items:center; gap:12px;">
                     <span class="settings-slider-label">Number display</span>
                     <div class="dropdown" id="numberformat-dropdown" style="margin-left: 12px;">
-                        <button id="numberformat-button" class="dropbtn" aria-haspopup="true" aria-expanded="false">Normal</button>
-                        <div id="numberformatDropdown" class="dropdown-content" role="menu" aria-hidden="true">
+                        <button id="numberformat-button"
+                                class="dropbtn"
+                                aria-haspopup="true"
+                                aria-expanded="false">Normal</button>
+                        <div id="numberformatDropdown"
+                             class="dropdown-content"
+                             role="menu"
+                             aria-hidden="true">
                             <button role="menuitem" data-format="normal">Normal</button>
                             <button role="menuitem" data-format="engineering">Engineering</button>
                             <button role="menuitem" data-format="emojis">Letters</button>
@@ -242,23 +323,59 @@
     <div class="username-container">
         <h2>Enter your username</h2>
         <div class="input-wrapper">
-            <input id="username-input" type="text" maxLength="15" aria-label="Username">
+            <input id="username-input" type="text" maxlength="15" aria-label="Username">
             <label for="username-input" class="floating-label">Username</label>
         </div>
-        <button id="notify-btn">Play</button>
+        <button id="notify-btn" type="button">Play</button>
     </div>
 
     <script src="script.js" defer></script>
 
     <script>
-      window.intercomSettings = {
-        api_base: "https://api-iam.intercom.io",
-        app_id: "k8ut0quz",
-      };
+        window.intercomSettings = {
+            api_base: "https://api-iam.intercom.io",
+            app_id: "k8ut0quz"
+        };
     </script>
 
     <script>
-      (function(){var w=window;var ic=w.Intercom;if(typeof ic==="function"){ic('reattach_activator');ic('update',w.intercomSettings);}else{var d=document;var i=function(){i.c(arguments);};i.q=[];i.c=function(args){i.q.push(args);};var l=function(){var s=d.createElement('script');s.type='text/javascript';s.async=true;s.src='https://widget.intercom.io/widget/k8ut0quz';var x=d.getElementsByTagName('script')[0];x.parentNode.insertBefore(s,x);};if(document.readyState==='complete'){l();}else if(w.attachEvent){w.attachEvent('onload',l);}else{w.addEventListener('load',l,false);}}})();
+        (function () {
+            var w = window;
+            var ic = w.Intercom;
+
+            if (typeof ic === "function") {
+                ic("reattach_activator");
+                ic("update", w.intercomSettings);
+            } else {
+                var d = document;
+                var i = function () {
+                    i.c(arguments);
+                };
+
+                i.q = [];
+                i.c = function (args) {
+                    i.q.push(args);
+                };
+
+                var l = function () {
+                    var s = d.createElement("script");
+                    s.type = "text/javascript";
+                    s.async = true;
+                    s.src = "https://widget.intercom.io/widget/k8ut0quz";
+
+                    var x = d.getElementsByTagName("script")[0];
+                    x.parentNode.insertBefore(s, x);
+                };
+
+                if (document.readyState === "complete") {
+                    l();
+                } else if (w.attachEvent) {
+                    w.attachEvent("onload", l);
+                } else {
+                    w.addEventListener("load", l, false);
+                }
+            }
+        })();
     </script>
 </body>
 </html>

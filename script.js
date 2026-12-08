@@ -179,6 +179,8 @@ document.addEventListener('DOMContentLoaded', function () {
     const numberFormatButton = document.getElementById('numberformat-button');
     const numberFormatMenu = document.getElementById('numberformatDropdown');
 
+    const buildingsView = document.getElementById('buildings-view');
+
     const sfxVolumeSlider = document.getElementById('sfx-volume');
     const AUDIO_MAX = 5;
 
@@ -1179,56 +1181,73 @@ button.innerHTML = `
         });
     })();
 
-    function clearSelectedTabs() {
-        [buildingsButton, upgradesButton].forEach((button) => {
-            if (!button) return;
-            button.classList.remove('selected');
-            button.setAttribute('aria-pressed', 'false');
-        });
-    }
+function clearSelectedTabs() {
+    [buildingsButton, upgradesButton].forEach((button) => {
+        if (!button) return;
 
-    function hideAllPanels() {
-        if (upgradeContainer) upgradeContainer.style.display = 'none';
-        if (upgradesContainer) upgradesContainer.style.display = 'none';
-        if (changelogContainer) changelogContainer.style.display = 'none';
-    }
-
-    function showTab(tabName) {
-        hideAllPanels();
-        clearSelectedTabs();
-
-        if (tabName === 'buildings') {
-            if (upgradeContainer) upgradeContainer.style.display = 'flex';
-            buildingsButton?.classList.add('selected');
-            buildingsButton?.setAttribute('aria-pressed', 'true');
-        } else if (tabName === 'upgrades') {
-            if (upgradesContainer) upgradesContainer.style.display = 'flex';
-            upgradesButton?.classList.add('selected');
-            upgradesButton?.setAttribute('aria-pressed', 'true');
-        } else if (tabName === 'changelog' && changelogContainer) {
-            changelogContainer.style.display = 'flex';
-        }
-    }
-
-    buildingsButton?.addEventListener('click', () => showTab('buildings'));
-    upgradesButton?.addEventListener('click', () => showTab('upgrades'));
-
-    [buildingsButton, upgradesButton].filter(Boolean).forEach((button, index, buttons) => {
-        button.tabIndex = 0;
-
-        button.addEventListener('keydown', (event) => {
-            if (event.key === 'ArrowRight' || event.key === 'ArrowLeft') {
-                event.preventDefault();
-                const direction = event.key === 'ArrowRight' ? 1 : -1;
-                const next = buttons[(index + direction + buttons.length) % buttons.length];
-                next.focus();
-                next.click();
-            } else if (event.key === 'Enter' || event.key === ' ') {
-                event.preventDefault();
-                button.click();
-            }
-        });
+        button.classList.remove('selected');
+        button.setAttribute('aria-pressed', 'false');
+        button.setAttribute('aria-selected', 'false');
     });
+}
+
+function showTab(tabName) {
+    const showBuildings = tabName === 'buildings';
+    const showUpgrades = tabName === 'upgrades';
+
+    clearSelectedTabs();
+
+    // Keep the shared card (and its tab header) visible for both views.
+    if (upgradeContainer) {
+        upgradeContainer.style.display = 'flex';
+    }
+
+    if (changelogContainer) {
+        changelogContainer.style.display = 'none';
+    }
+
+    if (buildingsView) {
+        buildingsView.hidden = !showBuildings;
+        buildingsView.style.display = showBuildings ? 'flex' : 'none';
+    }
+
+    if (upgradesContainer) {
+        upgradesContainer.hidden = !showUpgrades;
+        upgradesContainer.style.display = showUpgrades ? 'flex' : 'none';
+    }
+
+    if (showBuildings) {
+        buildingsButton?.classList.add('selected');
+        buildingsButton?.setAttribute('aria-pressed', 'true');
+        buildingsButton?.setAttribute('aria-selected', 'true');
+    } else if (showUpgrades) {
+        upgradesButton?.classList.add('selected');
+        upgradesButton?.setAttribute('aria-pressed', 'true');
+        upgradesButton?.setAttribute('aria-selected', 'true');
+    }
+}
+
+buildingsButton?.addEventListener('click', () => showTab('buildings'));
+upgradesButton?.addEventListener('click', () => showTab('upgrades'));
+
+[buildingsButton, upgradesButton].filter(Boolean).forEach((button, index, buttons) => {
+    button.tabIndex = 0;
+
+    button.addEventListener('keydown', (event) => {
+        if (event.key === 'ArrowRight' || event.key === 'ArrowLeft') {
+            event.preventDefault();
+
+            const direction = event.key === 'ArrowRight' ? 1 : -1;
+            const next = buttons[(index + direction + buttons.length) % buttons.length];
+
+            next.focus();
+            next.click();
+        } else if (event.key === 'Enter' || event.key === ' ') {
+            event.preventDefault();
+            button.click();
+        }
+    });
+});
 
     function closeNavigationMenu({ returnFocus = false } = {}) {
         if (!navigationMenu || !menuButton) return;
