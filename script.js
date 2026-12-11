@@ -570,7 +570,7 @@ button.innerHTML = `
             { id: 'autotap-label', text: 'Autotap', cps: autotapCps, owned: ownedAutotaps, produced: producedAutotaps, tooltipId: 'autotap-tooltip' },
             { id: 'clickboost-label', text: 'Clickboost', cps: 0, owned: ownedClickBoosts, produced: 0, tooltipId: 'clickboost-tooltip' },
             { id: 'pickaxe-label', text: 'Mana Wisp', cps: pickaxeCps, owned: ownedPickaxes, produced: producedPickaxes, tooltipId: 'pickaxe-tooltip' },
-            { id: 'farm-label', text: 'Shovel', cps: farmCps, owned: ownedFarms, produced: producedFarms, tooltipId: 'farm-tooltip' },
+            { id: 'farm-label', text: 'Apprentice Mage', cps: farmCps, owned: ownedFarms, produced: producedFarms, tooltipId: 'farm-tooltip' },
             { id: 'mine-label', text: 'Crystal', cps: mineCps, owned: ownedMines, produced: producedMines, tooltipId: 'mine-tooltip' },
             { id: 'factory-label', text: 'Factory', cps: factoryCps, owned: ownedFactories, produced: producedFactories, tooltipId: 'factory-tooltip' },
             { id: 'bank-label', text: 'Shield', cps: bankCps, owned: ownedBanks, produced: producedBanks, tooltipId: 'bank-tooltip' },
