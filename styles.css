@@ -477,8 +477,8 @@ body.dark-mode .segmented-control button:hover:not(.selected) {
     align-items: center;
     justify-content: center;
     gap: 8px;
-    width: 160px;
-    height: 56px;
+    width: 130px;
+    height: 60px;
     padding: 12px 16px;
     overflow: hidden;
     border: 2px solid;
