@@ -267,7 +267,6 @@ body.dark-mode #cookie {
     border-radius: 15px;
     background: linear-gradient(180deg, #00aaff, #006ea6);
     color: white;
-    box-shadow: inset 0 -2.5px 0 #00000080;
 }
 
 .home-icon {
