@@ -496,6 +496,11 @@ body.dark-mode .segmented-control button:hover:not(.selected) {
     transform: scale(0.95);
 }
 
+.upgrade-item button .cost {
+    font-weight: 700;
+    transition: font-size 0.15s ease;
+}
+
 .upgrade-item button .btn-left-icon {
     display: inline-flex;
     flex: 0 0 auto;
@@ -549,7 +554,6 @@ body.dark-mode .segmented-control button:hover:not(.selected) {
     color: white;
     paint-order: stroke fill;
     -webkit-text-stroke: 5px black;
-    filter: drop-shadow(0 1.5px 0 #000);
 }
 
 .upgrade-item button .cost {

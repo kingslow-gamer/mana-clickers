@@ -571,11 +571,11 @@ button.innerHTML = `
             { id: 'clickboost-label', text: 'Clickboost', cps: 0, owned: ownedClickBoosts, produced: 0, tooltipId: 'clickboost-tooltip' },
             { id: 'pickaxe-label', text: 'Mana Wisp', cps: pickaxeCps, owned: ownedPickaxes, produced: producedPickaxes, tooltipId: 'pickaxe-tooltip' },
             { id: 'farm-label', text: 'Apprentice Mage', cps: farmCps, owned: ownedFarms, produced: producedFarms, tooltipId: 'farm-tooltip' },
-            { id: 'mine-label', text: 'Crystal', cps: mineCps, owned: ownedMines, produced: producedMines, tooltipId: 'mine-tooltip' },
-            { id: 'factory-label', text: 'Factory', cps: factoryCps, owned: ownedFactories, produced: producedFactories, tooltipId: 'factory-tooltip' },
-            { id: 'bank-label', text: 'Shield', cps: bankCps, owned: ownedBanks, produced: producedBanks, tooltipId: 'bank-tooltip' },
-            { id: 'temple-label', text: 'Temple', cps: templeCps, owned: ownedTemples, produced: producedTemples, tooltipId: 'temple-tooltip' },
-            { id: 'wizard-label', text: 'Gametower', cps: wizardCps, owned: ownedWizards, produced: producedWizards, tooltipId: 'wizard-tooltip' }
+            { id: 'mine-label', text: 'Mana Well', cps: mineCps, owned: ownedMines, produced: producedMines, tooltipId: 'mine-tooltip' },
+            { id: 'factory-label', text: 'Rune Stone', cps: factoryCps, owned: ownedFactories, produced: producedFactories, tooltipId: 'factory-tooltip' },
+            { id: 'bank-label', text: 'Alchemy Lab', cps: bankCps, owned: ownedBanks, produced: producedBanks, tooltipId: 'bank-tooltip' },
+            { id: 'temple-label', text: 'Leyline Extractor', cps: templeCps, owned: ownedTemples, produced: producedTemples, tooltipId: 'temple-tooltip' },
+            { id: 'wizard-label', text: 'Wizard Tower', cps: wizardCps, owned: ownedWizards, produced: producedWizards, tooltipId: 'wizard-tooltip' }
         ];
 
         labels.forEach((item) => {
@@ -624,10 +624,13 @@ button.innerHTML = `
                 costElement = button.querySelector('.cost');
             }
 
-            if (costElement) {
-                costElement.innerHTML = formatCookieValue(value);
-                costElement.dataset.value = String(value);
-            }
+if (costElement) {
+    costElement.innerHTML = formatCookieValue(value);
+    costElement.dataset.value = String(value);
+
+    const extraCharacters = Math.max(0, costElement.textContent.trim().length - 5);
+    costElement.style.fontSize = `${Math.max(12, 24 - extraCharacters * 2)}px`;
+}
         };
 
         setCost(upgradeButtonElement, upgradeCost);
