@@ -342,7 +342,7 @@ body.dark-mode .segmented-control button:hover:not(.selected) {
 .upgrade-container {
     position: absolute;
     top: 95px;
-    left: 50%;
+    left: 65%;
     display: flex;
     flex-direction: column;
     align-items: flex-start;
