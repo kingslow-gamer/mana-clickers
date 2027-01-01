@@ -40,7 +40,13 @@ body {
     margin: 0;
     padding: 0;
     overflow: hidden;
-    background: #25467b;
+    background: url(https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/u/eff096d8-b43d-416f-b75c-61bba49442fd/u2stpt.png/v1/fill/w_1095,h_730,q_70,strp/arcane_moonlit_wizard_sanctum_by_kingslow_gamer_dnlywqs-pre.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9ODU0IiwicGF0aCI6Ii91L2VmZjA5NmQ4LWI0M2QtNDE2Zi1iNzVjLTYxYmJhNDk0NDJmZC91MnN0cHQucG5nIiwid2lkdGgiOiI8PTEyODAifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.a6yEECqBJbGX1KUhy1Zbc4hdqVDqI9r0tJG2UlqnoXc);
+    background-size: cover !important;
+    background-position: 35% 70% !important;
+    background-repeat: no-repeat !important;
+    background-attachment: fixed !important;
+    min-height: 100vh;
+    margin: 0;
     color: white;
     font-family: "Game Font", sans-serif;
     letter-spacing: 0.5px;
@@ -54,9 +60,9 @@ body.dark-mode {
 
 h1 {
     display: block;
-    margin: -0.33em 0 0.67em;
+    margin: -0.33em 0 0.27em;
     color: black;
-    font-size: 1.15em;
+    font-size: 1.4em;
     font-weight: 700;
     unicode-bidi: isolate;
     transition: color 0.19s ease-in-out;
@@ -340,9 +346,11 @@ body.dark-mode .segmented-control button:hover:not(.selected) {
 
 /* Buildings panel */
 .upgrade-container {
-    position: absolute;
+    position: fixed;
     top: 95px;
     left: 65%;
+    right: 0;
+    bottom: 0;
     display: flex;
     flex-direction: column;
     align-items: flex-start;
@@ -482,7 +490,7 @@ body.dark-mode .segmented-control button:hover:not(.selected) {
     overflow: hidden;
     border: 2px solid;
     border-radius: 16px;
-    background: linear-gradient(180deg, #167cdb, #5a8dff);
+    background: linear-gradient(0deg, #00aaff, #006ea6);
     box-shadow: inset 0 2px 0 #c3bfbf80;
     color: black;
     cursor: pointer;
@@ -895,10 +903,10 @@ body.dark-mode .user-info .building-stats-btn {
     max-height: 580px;
     padding: 20px;
     border-radius: 30px;
-    background: linear-gradient(180deg, #51535d, #3d3d3d);
+    background: linear-gradient(180deg, #6231e6, #9879ec);
     color: black;
     border: 5px solid black;
-    box-shadow: inset 0 -4px 0 #00000080;
+    box-shadow: inset 0 3px 0 #dedede80;
     font-family: "Game Font", sans-serif;
 }
 
@@ -974,10 +982,10 @@ body.dark-mode .user-info .building-stats-btn {
     padding: 24px 24px 18px;
     overflow-y: auto;
     border-radius: 30px;
-    background-color: #ffffffc9;
-    color: black;
-    backdrop-filter: blur(7px);
-    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.1);
+    border: 5px solid black;
+    background: linear-gradient(180deg, #545454, #8f8f8f);
+    color: white;
+    box-shadow: inset 0 3px 0 #dedede80;
     font-family: "Game Font", sans-serif;
     transition: all 0.19s ease-in-out;
 }
@@ -986,6 +994,9 @@ body.dark-mode .user-info .building-stats-btn {
     margin-bottom: 18px;
     font-size: 30px;
     font-weight: bold;
+    paint-order: stroke fill;
+    -webkit-text-stroke: 5px black;
+    filter: drop-shadow(0 1.5px 0 #000);
 }
 
 .settings-row {
@@ -1002,7 +1013,7 @@ body.dark-mode .user-info .building-stats-btn {
 
 .settings-slider {
     width: 180px;
-    height: 8px;
+    height: 18px;
     margin-right: 10px;
     margin-left: 18px;
     appearance: none;
@@ -1352,6 +1363,55 @@ body.dark-mode .animating-number {
     display: none !important;
 }
 
+.navigation-menu::before,
+.navigation-menu::after {
+    position: absolute;
+    left: 53%;
+    width: 0;
+    height: 0;
+    transform: translateX(-50%);
+    content: "";
+}
+
+.navigation-menu::before {
+    top: -15px;
+    border-right: 14px solid transparent;
+    border-bottom: 15px solid black;
+    border-left: 14px solid transparent;
+}
+
+.navigation-menu::after {
+    top: -11px;
+    border-right: 12px solid transparent;
+    border-bottom: 12px solid white;
+    border-left: 12px solid transparent;
+}
+
+body.dark-mode .navigation-menu::after {
+    border-bottom-color: #1d1919;
+}
+
+@media (max-width: 480px) {
+    .navigation-menu::before,
+    .navigation-menu::after {
+        left: 87%;
+    }
+}
+
+body.navigation-menu-open::before {
+    position: fixed;
+    z-index: 99998;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.62);
+    backdrop-filter: blur(7px);
+    -webkit-backdrop-filter: blur(7px);
+    content: "";
+}
+
+.navigation-menu {
+    z-index: 100001;
+}
+
 .navigation-menu {
     position: fixed;
     z-index: 100001;
@@ -1360,40 +1420,42 @@ body.dark-mode .animating-number {
     width: 250px;
     box-sizing: border-box;
     padding: 8px;
-    border: 1px solid rgba(0, 0, 0, 0.3);
     border-radius: 14px;
-    background: #51535d;
-    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+    background: white;
+    border: 3px solid black;
 }
 
 .navigation-menu-item {
+    position: relative;
     display: flex;
     align-items: center;
-    justify-content: flex-start;
+    justify-content: center;
     gap: 12px;
-    width: 100%;
-    padding: 10px 12px;
-    border: 0;
+    width: calc(100% - 8px);
+    margin: 4px auto;
+    padding: 8px 12px;
+    border: 2px solid black;
     border-radius: 9px;
-    background: transparent;
+    background: linear-gradient(0deg, #00aaff, #006ea6);
+    box-shadow: inset 0 2px 0 #c3bfbf80;
     color: white;
     cursor: pointer;
     font: inherit;
-    text-align: left;
-}
-
-.navigation-menu-item:hover,
-.navigation-menu-item:focus-visible {
-    background: var(--accent);
+    text-align: center;
+    font-size: 20px;
+    paint-order: stroke fill;
+    -webkit-text-stroke: 2px black;
 }
 
 .navigation-menu-item img,
 .menu-settings-icon {
     display: block;
     flex: 0 0 24px;
-    width: 50px;
-    height: 50px;
+    width: 30px;
+    height: 30px;
     object-fit: contain;
+    position: absolute;
+    left: 3px;
 }
 
 .menu-settings-icon {
@@ -1552,7 +1614,7 @@ body.dark-mode .close-panel-modal {
 
 .navigation-menu {
     top: 90px;
-    right: 195px;
+    right: 165px;
     bottom: auto;
     left: auto;
 }

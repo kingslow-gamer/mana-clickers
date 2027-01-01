@@ -250,6 +250,13 @@ document.addEventListener('DOMContentLoaded', function () {
         Qadc: 'o'
     };
 
+    function normalizeNumberForFormatting(number) {
+        const nearestInteger = Math.round(number);
+        return Math.abs(number - nearestInteger) <= 0.0001
+            ? nearestInteger
+            : number;
+    }
+
     function formatNumberEngineering(number) {
         if (number >= 1000) {
             const tier = Math.floor(Math.log10(number) / 3);
@@ -303,7 +310,7 @@ document.addEventListener('DOMContentLoaded', function () {
             const tier = Math.floor(Math.log10(number) / 3);
             const suffix = suffixes[tier - 1] || '';
             const scaled = number / Math.pow(10, tier * 3);
-            return `${scaled.toFixed(2)}<span class="num-suffix">${suffix}</span>`;
+            return `${scaled.toFixed(1)}<span class="num-suffix">${suffix}</span>`;
         }
         return Math.floor(number).toLocaleString();
     }
@@ -313,7 +320,7 @@ document.addEventListener('DOMContentLoaded', function () {
             const tier = Math.floor(Math.log10(number) / 3);
             const suffix = suffixes[tier - 1] || '';
             const scaled = number / Math.pow(10, tier * 3);
-            return `${scaled.toFixed(2)}${suffix}`;
+            return `${scaled.toFixed(1)}${suffix}`;
         }
         if (Math.abs(number - Math.round(number)) > 0.0001) {
             return number.toFixed(2);
@@ -322,6 +329,7 @@ document.addEventListener('DOMContentLoaded', function () {
     }
 
     function formatNumber(number) {
+        number = normalizeNumberForFormatting(number);
         switch (numberFormatMode) {
             case 'engineering':
                 return formatNumberEngineering(number);
@@ -333,6 +341,7 @@ document.addEventListener('DOMContentLoaded', function () {
     }
 
     function formatNumberPlain(number) {
+        number = normalizeNumberForFormatting(number);
         switch (numberFormatMode) {
             case 'engineering':
                 return formatNumberEngineeringPlain(number);
@@ -344,6 +353,7 @@ document.addEventListener('DOMContentLoaded', function () {
     }
 
     function formatCookieValue(number) {
+        number = normalizeNumberForFormatting(number);
         if (number >= 1000) return formatNumber(number);
         if (Math.abs(number - Math.round(number)) > 0.0001) {
             return number.toFixed(2);
@@ -352,6 +362,7 @@ document.addEventListener('DOMContentLoaded', function () {
     }
 
     function formatPerSecond(number) {
+        number = normalizeNumberForFormatting(number);
         if (number >= 1000) return formatNumber(number);
         if (Math.abs(number - Math.round(number)) > 0.0001) {
             return number.toFixed(2);
